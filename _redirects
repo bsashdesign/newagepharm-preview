@@ -27,3 +27,8 @@
 /privacy-policy  /privacy/  301
 /cookie-settings  /privacy/  301
 /search  /  301
+
+# The old Webflow site's pages that kept their name: permanent, so search engines move them
+# (Cloudflare's own slash redirect is a temporary 307).
+/insurance  /insurance/  301
+/products  /products/  301
