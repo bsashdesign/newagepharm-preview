@@ -1,0 +1,1 @@
+var e=navigator.connection,t=!e?.saveData&&!/2g/.test(e?.effectiveType??``);export{t};
